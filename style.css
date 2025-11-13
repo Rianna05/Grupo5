@@ -1,0 +1,139 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #111;
+    color: #f5f5f5;
+}
+
+header {
+    background-color: #222;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #d4af37;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 1.1em;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+.social {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.social__botao {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #9370db;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.social__botao:hover {
+    background-color: #b99ff5;
+    transform: scale(1.05);
+}
+
+.social__botao img {
+    width: 22px;
+    height: 22px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px;
+    background-color: #1a1a1a;
+}
+
+.text {
+    flex: 7;
+    margin-right: 30px;
+    line-height: 1.7;
+}
+.text0 {
+    flex: 7;
+    margin-right: 30px;
+    line-height: 1.7;
+}
+
+.text p {
+    margin-bottom: 15px;
+}
+
+.text h2 {
+    color: #d4af37;
+}
+
+.image img {
+    width: 350px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+main {
+    padding-bottom: 80px;
+}
+
+footer {
+    background-color: #b89b51;
+    color: #000;
+    text-align: center;
+    padding: 15px 0;
+    font-weight: bold;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.principal__link__botao {
+    text-decoration: none;
+    color: white;
+    background-color: #08060c;
+    font-size: 22px;
+    border: solid 0.1em #9370db;
+    padding: 0.8em 1.5em;
+    width: 12em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5em;
+    margin: 1em 0;
+    transition: background-color 0.3s ease;
+}
+
+.principal__link__botao:hover {
+    background-color: #9370db;
+}
+
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image img {
+        width: 100%;
+        max-width: 400px;
+        margin-top: 20px;
+    }
+}
